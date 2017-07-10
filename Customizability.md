@@ -23,8 +23,8 @@ Write for your cards
          **militaryPoints** if you have a specific **militaryPoints** required amount, also variable in the file.
        * Venture cards can have two alternatives cost, one of these "prices" is always based on **militaryPoint** and the 
          player should have the faculty to choose which cost he wants to pay. 
-       * Its immediate effect can be to instantly get a various amount and type of all the in game resources 
-         (**coin**,**wood**,**stone**,**servant**,**faithPoint**,**victoryPoint**,**militaryPoint**,**councilPrivilege**).
+       * Its immediate effect can be to instantly get a various amount and type of all the in game resources: 
+         **coin**,**wood**,**stone**,**servant**,**faithPoint**,**victoryPoint**,**militaryPoint**,**councilPrivilege**.
        * Also the immidiate effect could be to activate an instant production or harvest action with a certain value. 
        * Its permanent effect can be only to Receive a variable amount of **victoryPoints**
           
