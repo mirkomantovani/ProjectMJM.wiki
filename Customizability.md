@@ -26,6 +26,6 @@ Write for your cards
        * Its immediate effect can be to instantly get a various amount and type of all the in game resources: 
          **coin**,**wood**,**stone**,**servant**,**faithPoint**,**victoryPoint**,**militaryPoint**,**councilPrivilege**.
        * Also the immidiate effect could be to activate an instant production or harvest action with a certain value. 
-       * Its permanent effect can be only to Receive a variable amount of **victoryPoints**
+       * Its permanent effect can be only to receive a variable amount of **victoryPoints**
           
 
