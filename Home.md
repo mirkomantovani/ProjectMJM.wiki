@@ -3,7 +3,7 @@ In this wiki you will be able to find some general information and requirements 
 
 ## INDEX
 1. [Specifications Coverd](https://github.com/mirkomantovani/ProjectMJM/wiki/SpecificationsCovered)
-2. [Game Customizability](https://github.com/mirkomantovani/ProjectMJM/wiki/GameCustomizability)
+2. [Game Customizability](https://github.com/mirkomantovani/ProjectMJM/wiki/Customizability)
 3. [UML](https://github.com/mirkomantovani/ProjectMJM/wiki/UMLComplete)
 4. [Model Clarifications](https://github.com/mirkomantovani/ProjectMJM/wiki/ModelClarifications)
 5. [Networking Clarifications](https://github.com/mirkomantovani/ProjectMJM/wiki/NetworkingClarifications)
