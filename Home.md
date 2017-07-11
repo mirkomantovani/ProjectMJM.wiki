@@ -15,6 +15,9 @@ In this wiki you will be able to find some general information and requirements 
 
 N.B. You can modify the max number of players by going to it.polimi.ingsw.ps19.constant.NetworkConstants and modifying the MAXPLAYERS constant up to 5 (to activate the fifth player). The server will enqueue the waiting players and it will wait a certaint time (taken from file) until all the players are connected or the timeout expires as requested by the specifications.
 
+## Our Fifth-Player Solution:
+We decided to add a little "spicy flavour" to the game by adding the figure of Satan into the game: his goal is to punish other players by subtracting them victory points. He has 99 victory points, and once per round he decides which player to punish preventing them to overcome him.
+
 ### Logo
 <img src="https://github.com/mirkomantovani/ProjectMJM/blob/master/src/main/resources/MJMLogoTransparent.png" width="48">
 
