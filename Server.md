@@ -14,8 +14,8 @@ When created the Server starts the listening on both Socket port and RMI.
 * The player can however reconnect and go on playing whenever he wants.
 * **Model-view** interactions: the model notifies the view that the state has changed (e.g. [`PlayerStatusChangeCommand`](https://github.com/mirkomantovani/ProjectMJM/blob/master/src/main/java/it/polimi/ingsw/ps19/command/toclient/PlayerStatusChangeCommand.java), [`OpponentStatusChangeCommand`](https://github.com/mirkomantovani/ProjectMJM/blob/master/src/main/java/it/polimi/ingsw/ps19/command/toclient/OpponentStatusChangeCommand.java)
 ## Authentication - Reconnection
-* A mandatory authentication is required to start playing.
-* This is needed for both saving player stats and let users reconnect into the game demonstrating they were actually playing in that game.
+* A mandatory **authentication** is required to start playing.
+* This is needed for both saving player stats and let users **reconnect** into the game demonstrating they were actually playing in that game.
 *  A standard String hashCode() was used to make the authentication possible without having to save sensitive information. 
 * A Thread saves updates the file containing Users information (played – won - lost matches, gameplay time) saving the on a File.
 
