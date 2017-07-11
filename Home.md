@@ -5,9 +5,7 @@ In this wiki you will be able to find some general information and requirements 
 1. [Specifications Covered](https://github.com/mirkomantovani/ProjectMJM/wiki/SpecificationsCovered)
 2. [Game Customizability](https://github.com/mirkomantovani/ProjectMJM/wiki/Customizability)
 3. [UML](https://github.com/mirkomantovani/ProjectMJM/wiki/UMLComplete)
-4. [Model Clarifications](https://github.com/mirkomantovani/ProjectMJM/wiki/ModelClarifications)
-5. [Networking Clarifications](https://github.com/mirkomantovani/ProjectMJM/wiki/NetworkingClarifications)
-6. [Others](https://github.com/mirkomantovani/ProjectMJM/wiki/Others)
+4. [Others](https://github.com/mirkomantovani/ProjectMJM/wiki/Others)
 
 ## How to start our application:
    In order to start our application you should follow these few upcoming steps:
