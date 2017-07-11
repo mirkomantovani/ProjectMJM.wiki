@@ -3,7 +3,12 @@
 
 In our game, development cards have a limited customizability range based on the card Type:
   * **Territory cards**:
-   Write for your cards
+       * As all cards you can change id, name and period to the card.
+       * They don't require any cost, so we don't take the cost into consideration for this type of card
+         and so we don't allow a territory card with a cost.
+       * Their effects (both immediate and harvest) can only consist of a resource chest where the amount of each resource  
+         in the chest can be arbitrarily changed.
+       * Each territory card has a Harvest Cost that can be changed as well
   * **Building cards**:
        * As all cards you can change id, name and period to the card.
        * A building card cost can be a certain amount of **coins**, **woods**, **stones** and **servants**.
