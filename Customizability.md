@@ -21,7 +21,19 @@ In our game, development cards have a limited customizability range based on the
                _n4_ of resource _r4_ and (optional) _n2_ of resource _r4_ (r3 and r4 can be **privilege councils**).
 
   * **Character cards**:
-Write for your cards
+       * As all cards you can change id, name and period to the card.
+       * They only cost **coins**, so we don't consider character cards with a different cost.
+       * Their effects are various and we gave them the following customizability:
+            * Get an amount of **military  points** or **faith points** or **council privileges**
+            * Sum n to player's harvest / production values.
+            * Sum n to player's action value when taking a card of a specific type t.
+            * Take with a n action value a card of type t
+            * Get a discount (and an alternative discount) of n on a certain resource of type t (and optionally on another 
+              resource of type t)
+            * Prevent from taking the action space bonus related to the third and the fourth floor of a tower
+            * Take n **victory points**, foreach m **military points**
+            * Take n **victory points**, foreach card of type t
+            * Activate a Harvest or Production action with a value of n
   * **Venture cards**:
        * As all cards you can change id, name and period to the card.
        * A Venture card cost can be a certain amount of **coins**, **woods**, **stones** and **servants** and 
@@ -30,7 +42,7 @@ Write for your cards
          player should have the faculty to choose which cost he wants to pay. 
        * Its immediate effect can be to instantly get a various amount and type of all the in game resources: 
          **coin**,**wood**,**stone**,**servant**,**faithPoint**,**victoryPoint**,**militaryPoint**,**councilPrivilege**.
-       * Also the immidiate effect could be to activate an instant production or harvest action with a certain value. 
+       * The immediate effect could also be to activate an instant production or harvest action with a certain value. 
        * Its permanent effect can be only to receive a variable amount of **victoryPoints**
           
 
