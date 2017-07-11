@@ -47,9 +47,10 @@ In our game, development cards have a limited customizability range based on the
  
 
 # Board customizability
-       We covered all the requirements about the customizability of the board, so we use file (.txt format) data to store 
-       and fetch all the data about Development Cards, Excomunication Cards, Action Space Bonuses, and all the other board 
-       (except for the market) element and moreover we take from file the timeout called for accessing a new 
-       game or for finishing your turn.
+*  We covered all the requirements about the customizability of the board, so we use file (.txt format) data to store 
+   and fetch all the data about Development Cards, Excomunication Cards, Action Space Bonuses, and all the other board 
+   (except for the market) elements and moreover we take from file the timeout called for accessing a new 
+   game or for finishing your turn too.
+
 
 
