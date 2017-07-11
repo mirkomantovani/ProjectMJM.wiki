@@ -13,6 +13,8 @@ In this wiki you will be able to find some general information and requirements 
 * Now it's time for the **Client**: select the `ClientLauncher` class and run it
 * You should be now asked to insert the mode connection and the User Interface, insert them and you'll be ready to play!
 
+N.B. You can modify the max number of players by going to it.polimi.ingsw.ps19.constant.NetworkConstants and modifying the MAXPLAYERS constant up to 5 (to activate the fifth player). The server will enqueue the waiting players and it will wait a certaint time (taken from file) until all the players are connected or the timeout expires as requested by the specifications.
+
 ### Logo
 <img src="https://github.com/mirkomantovani/ProjectMJM/blob/master/src/main/resources/MJMLogoTransparent.png" width="48">
 
