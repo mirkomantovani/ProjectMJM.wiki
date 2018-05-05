@@ -1,4 +1,4 @@
-# Specifications we menaged to achieve
+# Specifications we managed to achieve
 
 ***
 ## Game specific requirements:
